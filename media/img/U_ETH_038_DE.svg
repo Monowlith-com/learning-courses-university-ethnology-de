@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" xml:lang="de" aria-labelledby="title description">
+<title id="title">Global Health und die Politik der Kennzahlen</title><desc id="description">Registrierung: A: 80 · B: 100. Folgekontakt: A: 48 · B: 50. Anteil: A: 60 Prozent · B: 50 Prozent.</desc>
+<rect width="960" height="440" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#142532">
+<text x="40" y="63" font-size="34" font-weight="700">Global Health und die Politik der Kennzahlen</text>
+<text x="40" y="104" font-size="23">Zähler und Nenner sichtbar halten</text>
+<path d="M40 126H920" stroke="#b6c0c7" stroke-width="2"/>
+<text x="55" y="184" fill="#184b68" font-size="25" font-weight="700">Registrierung</text>
+<text x="325" y="184" font-size="24">A: 80 · B: 100</text>
+<path d="M55 207H905" stroke="#c2c9ce"/>
+<text x="55" y="262" fill="#184b68" font-size="25" font-weight="700">Folgekontakt</text>
+<text x="325" y="262" font-size="24">A: 48 · B: 50</text>
+<path d="M55 285H905" stroke="#c2c9ce"/>
+<text x="55" y="340" fill="#184b68" font-size="25" font-weight="700">Anteil</text>
+<text x="325" y="340" font-size="24">A: 60 Prozent · B: 50 Prozent</text>
+<path d="M55 363H905" stroke="#c2c9ce"/>
+</g></svg>

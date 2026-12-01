@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" xml:lang="de" aria-labelledby="title description">
+<title id="title">Öffentliche und angewandte Ethnologie</title><desc id="description">Auftrag: Geringe Terminnutzung klären. Befund: Lücke im Busfahrplan. Rückgabe: Karte und prüfbare Option.</desc>
+<rect width="960" height="440" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#142532">
+<text x="40" y="63" font-size="34" font-weight="700">Öffentliche und angewandte Ethnologie</text>
+<text x="40" y="104" font-size="23">Befund und Empfehlung unterscheiden</text>
+<path d="M40 126H920" stroke="#b6c0c7" stroke-width="2"/>
+<rect x="40" y="179" width="266" height="149" rx="8" fill="#fff" stroke="#81909b" stroke-width="2"/>
+<text x="59" y="213" fill="#184b68" font-size="24" font-weight="700">Auftrag</text>
+<text x="59" y="246" font-size="22"><tspan x="59" dy="0">Geringe</tspan><tspan x="59" dy="27">Terminnutzung</tspan><tspan x="59" dy="27">klären</tspan></text>
+<rect x="347" y="179" width="266" height="149" rx="8" fill="#fff" stroke="#81909b" stroke-width="2"/>
+<text x="366" y="213" fill="#184b68" font-size="24" font-weight="700">Befund</text>
+<text x="366" y="246" font-size="22"><tspan x="366" dy="0">Lücke im</tspan><tspan x="366" dy="27">Busfahrplan</tspan></text>
+<rect x="654" y="179" width="266" height="149" rx="8" fill="#fff" stroke="#81909b" stroke-width="2"/>
+<text x="673" y="213" fill="#184b68" font-size="24" font-weight="700">Rückgabe</text>
+<text x="673" y="246" font-size="22"><tspan x="673" dy="0">Karte und prüfbare</tspan><tspan x="673" dy="27">Option</tspan></text>
+<path d="M310 253H333L341 253" fill="none" stroke="#2b647e" stroke-width="3"/>
+<path d="M332 246L341 253L332 260" fill="none" stroke="#2b647e" stroke-width="3"/>
+<path d="M617 253H640L648 253" fill="none" stroke="#2b647e" stroke-width="3"/>
+<path d="M639 246L648 253L639 260" fill="none" stroke="#2b647e" stroke-width="3"/>
+</g></svg>
